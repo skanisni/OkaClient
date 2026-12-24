@@ -1,8 +1,8 @@
 {
-    "name": "OkaClient",
-    "preductname": "Oka Client",
+    "name": "Guildsmp",
+    "preductname": "Guildsmp",
     "version": "1.0.2",
-    "description": "Launcher Minecraft PvP Optimisé",
+    "description": "Launcher Minecraft de Guild smp !",
     "main": "src/app.js",
     "author": {
         "name": "Bode",
